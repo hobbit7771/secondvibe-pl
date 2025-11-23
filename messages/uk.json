@@ -1,0 +1,247 @@
+{
+  "common": {
+    "addToCart": "Додати до кошика",
+    "buyNow": "Купити зараз",
+    "price": "Ціна",
+    "size": "Розмір",
+    "condition": "Стан",
+    "brand": "Бренд",
+    "description": "Опис",
+    "category": "Категорія",
+    "search": "Пошук",
+    "filter": "Фільтрувати",
+    "sort": "Сортувати",
+    "loading": "Завантаження...",
+    "error": "Виникла помилка",
+    "save": "Зберегти",
+    "cancel": "Скасувати",
+    "delete": "Видалити",
+    "edit": "Редагувати",
+    "back": "Назад",
+    "next": "Далі",
+    "submit": "Відправити",
+    "total": "Всього"
+  },
+  "navigation": {
+    "home": "Головна",
+    "shop": "Магазин",
+    "aboutUs": "Про нас",
+    "contact": "Контакти",
+    "cart": "Кошик",
+    "profile": "Профіль",
+    "orders": "Замовлення",
+    "favorites": "Улюблені",
+    "logout": "Вийти",
+    "login": "Увійти",
+    "admin": "Адмін-панель",
+    "categories": "Категорії",
+    "language": "Мова"
+  },
+  "languages": {
+    "pl": "Польська",
+    "uk": "Українська",
+    "ru": "Російська"
+  },
+  "homepage": {
+    "hero": {
+      "title": "SecondVibe.pl",
+      "subtitle": "Мода з другої руки, першої якості",
+      "cta": "Переглянути колекцію"
+    },
+    "featured": "Рекомендовані товари",
+    "newArrivals": "Новинки",
+    "popularCategories": "Популярні категорії"
+  },
+  "shop": {
+    "title": "Магазин",
+    "filters": {
+      "gender": "Стать",
+      "category": "Категорія",
+      "size": "Розмір",
+      "condition": "Стан",
+      "priceRange": "Діапазон цін",
+      "brand": "Бренд",
+      "color": "Колір",
+      "clearAll": "Скинути фільтри"
+    },
+    "sort": {
+      "label": "Сортувати за",
+      "newest": "Найновіші",
+      "priceAsc": "Ціна: від нижчої",
+      "priceDesc": "Ціна: від вищої",
+      "popular": "Популярні"
+    },
+    "noResults": "Товари не знайдено",
+    "resultsCount": "{count} товарів"
+  },
+  "product": {
+    "soldOut": "Розпродано",
+    "reserved": "Зарезервовано"
+  },
+  "cart": {
+    "title": "Кошик",
+    "empty": "Ваш кошик порожній",
+    "continueShopping": "Повернутися до покупок",
+    "subtotal": "Проміжний підсумок",
+    "shipping": "Доставка",
+    "total": "До оплати",
+    "checkout": "Перейти до оплати",
+    "remove": "Видалити",
+    "itemsCount": "{count} товарів",
+    "viewCart": "Переглянути кошик",
+    "quantity": "Кількість"
+  },
+  "footer": {
+    "aboutUs": "Про SecondVibe",
+    "contact": "Контакти",
+    "shipping": "Доставка та повернення",
+    "privacy": "Політика конфіденційності",
+    "terms": "Правила",
+    "faq": "FAQ",
+    "followUs": "Слідкуйте за нами",
+    "newsletter": "Розсилка",
+    "subscribeNewsletter": "Підпишіться на новини SecondVibe",
+    "enterEmail": "Введіть email",
+    "subscribe": "Підписатися",
+    "copyright": "© 2024 SecondVibe.pl. Усі права захищені."
+  },
+  "layout": {
+    "categoryDrawer": {
+      "title": "Категорії",
+      "description": "Оберіть напрям і підкатегорію, щоб відфільтрувати каталог.",
+      "cta": "Категорії"
+    }
+  },
+  "profile": {
+    "title": "Мій профіль",
+    "personalInfo": "Особисті дані",
+    "email": "Email",
+    "name": "Ім'я та прізвище",
+    "phone": "Телефон",
+    "updateProfile": "Оновити профіль",
+    "changePassword": "Змінити пароль",
+    "memberSince": "З нами з",
+    "signInPrompt": "Увійдіть, щоб керувати профілем.",
+    "helper": "Заповніть дані, щоб швидше оформлювати замовлення.",
+    "success": "Профіль оновлено.",
+    "error": "Не вдалося зберегти зміни. Спробуйте пізніше.",
+    "pending": "Збереження...",
+    "ordersShortcut": "Історія покупок та статуси доставки.",
+    "favoritesShortcut": "Список збережених товарів та сповіщення про наявність.",
+    "tabs": {
+      "overview": "Дані",
+      "orders": "Замовлення",
+      "favorites": "Улюблені"
+    }
+  },
+  "orders": {
+    "title": "Мої замовлення",
+    "empty": "У вас ще немає замовлень",
+    "orderNumber": "Замовлення",
+    "date": "Дата",
+    "status": "Статус",
+    "total": "Сума",
+    "viewDetails": "Деталі",
+    "orderItems": "Товари",
+    "shippingInfo": "Адреса доставки",
+    "contact": "Контакт",
+    "paymentMethod": "Оплата",
+    "shippingMethod": "Доставка",
+    "backToList": "Повернутися до списку",
+    "signInPrompt": "Увійдіть, щоб переглянути історію замовлень.",
+    "historySubtitle": "Зведення покупок та поточні статуси.",
+    "statuses": {
+      "pending": "Очікує",
+      "confirmed": "Підтверджено",
+      "processing": "В обробці",
+      "shipped": "Відправлено",
+      "delivered": "Доставлено",
+      "cancelled": "Скасовано",
+      "refunded": "Повернено"
+    },
+    "trackingNumber": "Номер відстеження"
+  },
+  "favorites": {
+    "title": "Улюблені",
+    "empty": "Список улюблених поки порожній",
+    "removeConfirm": "Видалити товар з улюблених?",
+    "signInPrompt": "Увійдіть, щоб зберігати товари.",
+    "helper": "Ваш список збережених товарів.",
+    "remove": "Видалити",
+    "removing": "Видалення...",
+    "error": "Не вдалося видалити товар."
+  },
+  "admin": {
+    "products": {
+      "title": "Товари",
+      "addNew": "Додати товар",
+      "edit": "Редагувати товар",
+      "deleteConfirm": "Видалити цей товар?",
+      "createDescription": "Заповніть поля, щоб опублікувати новий товар.",
+      "createSuccess": "Товар збережено.",
+      "createError": "Не вдалося зберегти товар.",
+      "form": {
+        "basicInfo": "Основна інформація",
+        "title": "Назва товару",
+        "description": "Опис",
+        "price": "Ціна (PLN)",
+        "originalPrice": "Оригінальна ціна (за бажанням)",
+        "category": "Категорія",
+        "subcategory": "Підкатегорія",
+        "gender": "Стать",
+        "brand": "Бренд",
+        "size": "Розмір",
+        "condition": "Стан",
+        "status": "Статус",
+        "images": "Зображення",
+        "mainImage": "Головне фото",
+        "additionalImages": "Додаткові фото",
+        "uploadImages": "Перетягніть файли або виберіть вручну",
+        "colors": "Кольори (через кому)",
+        "materials": "Матеріали (через кому)",
+        "measurements": "Замірювання (за бажанням)",
+        "chest": "Груди (см)",
+        "waist": "Талія (см)",
+        "length": "Довжина (см)",
+        "generateSlug": "Згенерувати автоматично",
+        "slug": "URL (slug)"
+      }
+    }
+  },
+  "conditions": {
+    "new_with_tags": "Новий з біркою",
+    "excellent": "Дуже добрий",
+    "good": "Добрий",
+    "fair": "Задовільний"
+  },
+  "seo": {
+    "home": {
+      "title": "SecondVibe.pl - Одяг Second Hand | Польща та Україна",
+      "description": "Найкращий одяг second hand у Польщі та Україні. Мода з другої руки за відмінними цінами."
+    }
+  },
+  "staticPages": {
+    "contact": {
+      "eyebrow": "Служба SecondVibe",
+      "title": "Звʼяжіться з нами",
+      "intro": "Допомагаємо з замовленнями, поверненнями та партнерством.",
+      "sections": {
+        "support": {
+          "title": "Підтримка",
+          "subtitle": "Допомога клієнтам",
+          "body": "Пишіть про статус замовлення, наявність товарів і повернення. Відповідаємо протягом 24 годин."
+        },
+        "phone": {
+          "title": "Телефон",
+          "subtitle": "Лінія SecondVibe",
+          "body": "Працюємо з понеділка по пʼятницю, 9:00-17:00."
+        },
+        "address": {
+          "title": "Шоурум",
+          "subtitle": "Чекаємо у Варшаві",
+          "body": "ul. Przykładowa 10/2, 00-001 Warszawa"
+        }
+      }
+    }
+  }
+}

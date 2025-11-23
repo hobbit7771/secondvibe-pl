@@ -1,0 +1,237 @@
+{
+  "common": {
+    "addToCart": "Добавить в корзину",
+    "buyNow": "Купить сейчас",
+    "price": "Цена",
+    "size": "Размер",
+    "condition": "Состояние",
+    "brand": "Бренд",
+    "description": "Описание",
+    "category": "Категория",
+    "search": "Поиск",
+    "filter": "Фильтр",
+    "sort": "Сортировать",
+    "loading": "Загрузка...",
+    "error": "Произошла ошибка",
+    "save": "Сохранить",
+    "cancel": "Отмена",
+    "delete": "Удалить",
+    "edit": "Редактировать",
+    "back": "Назад",
+    "next": "Далее",
+    "submit": "Отправить",
+    "total": "Всего"
+  },
+  "navigation": {
+    "home": "Главная",
+    "shop": "Магазин",
+    "aboutUs": "О нас",
+    "contact": "Контакты",
+    "cart": "Корзина",
+    "profile": "Профиль",
+    "orders": "Заказы",
+    "favorites": "Избранное",
+    "logout": "Выйти",
+    "login": "Войти",
+    "admin": "Админ-панель",
+    "categories": "Категории",
+    "language": "Язык"
+  },
+  "languages": {
+    "pl": "Польский",
+    "uk": "Украинский",
+    "ru": "Русский"
+  },
+  "shop": {
+    "title": "Магазин",
+    "filters": {
+      "gender": "Пол",
+      "category": "Категория",
+      "size": "Размер",
+      "condition": "Состояние",
+      "priceRange": "Диапазон цен",
+      "brand": "Бренд",
+      "color": "Цвет",
+      "clearAll": "Сбросить фильтры"
+    },
+    "sort": {
+      "label": "Сортировать по",
+      "newest": "Новинки",
+      "priceAsc": "Цена: от низкой",
+      "priceDesc": "Цена: от высокой",
+      "popular": "Популярные"
+    },
+    "noResults": "Товары не найдены",
+    "resultsCount": "{count} товаров"
+  },
+  "product": {
+    "soldOut": "Распродано",
+    "reserved": "Забронировано"
+  },
+  "cart": {
+    "title": "Корзина",
+    "empty": "Ваша корзина пуста",
+    "continueShopping": "Вернуться к покупкам",
+    "subtotal": "Промежуточный итог",
+    "shipping": "Доставка",
+    "total": "К оплате",
+    "checkout": "Перейти к оплате",
+    "remove": "Удалить",
+    "itemsCount": "{count} товаров",
+    "viewCart": "Перейти в корзину",
+    "quantity": "Количество"
+  },
+  "footer": {
+    "aboutUs": "О SecondVibe",
+    "contact": "Контакты",
+    "shipping": "Доставка и возвраты",
+    "privacy": "Политика конфиденциальности",
+    "terms": "Правила",
+    "faq": "FAQ",
+    "followUs": "Мы в соцсетях",
+    "newsletter": "Рассылка",
+    "subscribeNewsletter": "Подпишитесь на новости SecondVibe",
+    "enterEmail": "Введите email",
+    "subscribe": "Подписаться",
+    "copyright": "© 2024 SecondVibe.pl. Все права защищены."
+  },
+  "layout": {
+    "categoryDrawer": {
+      "title": "Категории",
+      "description": "Выберите направление и подкатегорию, чтобы сузить каталог.",
+      "cta": "Категории"
+    }
+  },
+  "profile": {
+    "title": "Мой профиль",
+    "personalInfo": "Личные данные",
+    "email": "Email",
+    "name": "Имя и фамилия",
+    "phone": "Телефон",
+    "updateProfile": "Обновить профиль",
+    "changePassword": "Сменить пароль",
+    "memberSince": "С нами с",
+    "signInPrompt": "Войдите, чтобы управлять профилем.",
+    "helper": "Заполните данные, чтобы быстрее оформлять заказы.",
+    "success": "Профиль обновлён.",
+    "error": "Не удалось сохранить изменения. Попробуйте позже.",
+    "pending": "Сохранение...",
+    "ordersShortcut": "История покупок и статусы доставки.",
+    "favoritesShortcut": "Список избранных товаров и уведомления о наличии.",
+    "tabs": {
+      "overview": "Данные",
+      "orders": "Заказы",
+      "favorites": "Избранное"
+    }
+  },
+  "orders": {
+    "title": "Мои заказы",
+    "empty": "У вас ещё нет заказов",
+    "orderNumber": "Заказ",
+    "date": "Дата",
+    "status": "Статус",
+    "total": "Сумма",
+    "viewDetails": "Подробнее",
+    "orderItems": "Товары",
+    "shippingInfo": "Адрес доставки",
+    "contact": "Контакт",
+    "paymentMethod": "Оплата",
+    "shippingMethod": "Доставка",
+    "backToList": "Вернуться к списку",
+    "signInPrompt": "Войдите, чтобы просмотреть историю заказов.",
+    "historySubtitle": "Сводка покупок и актуальные статусы.",
+    "statuses": {
+      "pending": "Ожидает",
+      "confirmed": "Подтверждён",
+      "processing": "В обработке",
+      "shipped": "Отправлен",
+      "delivered": "Доставлен",
+      "cancelled": "Отменён",
+      "refunded": "Возврат"
+    },
+    "trackingNumber": "Номер отслеживания"
+  },
+  "favorites": {
+    "title": "Избранное",
+    "empty": "Здесь будут ваши избранные товары",
+    "removeConfirm": "Удалить товар из избранного?",
+    "signInPrompt": "Войдите, чтобы сохранять товары.",
+    "helper": "Ваш список сохранённых товаров.",
+    "remove": "Удалить",
+    "removing": "Удаление...",
+    "error": "Не удалось удалить товар."
+  },
+  "admin": {
+    "products": {
+      "title": "Товары",
+      "addNew": "Добавить товар",
+      "edit": "Редактировать товар",
+      "deleteConfirm": "Удалить этот товар?",
+      "createDescription": "Заполните поля, чтобы опубликовать новый товар.",
+      "createSuccess": "Товар сохранён.",
+      "createError": "Не удалось сохранить товар.",
+      "form": {
+        "basicInfo": "Основная информация",
+        "title": "Название товара",
+        "description": "Описание",
+        "price": "Цена (PLN)",
+        "originalPrice": "Оригинальная цена (опционально)",
+        "category": "Категория",
+        "subcategory": "Подкатегория",
+        "gender": "Пол",
+        "brand": "Бренд",
+        "size": "Размер",
+        "condition": "Состояние",
+        "status": "Статус",
+        "images": "Изображения",
+        "mainImage": "Главное фото",
+        "additionalImages": "Дополнительные фото",
+        "uploadImages": "Перетащите файлы или выберите вручную",
+        "colors": "Цвета (через запятую)",
+        "materials": "Материалы (через запятую)",
+        "measurements": "Замеры (опционально)",
+        "chest": "Грудь (см)",
+        "waist": "Талия (см)",
+        "length": "Длина (см)",
+        "generateSlug": "Сгенерировать автоматически",
+        "slug": "URL (slug)"
+      }
+    }
+  },
+  "conditions": {
+    "new_with_tags": "Новый с биркой",
+    "excellent": "Очень хороший",
+    "good": "Хороший",
+    "fair": "Удовлетворительный"
+  },
+  "seo": {
+    "home": {
+      "title": "SecondVibe.pl - Одежда Second Hand | Польша и Украина",
+      "description": "Лучшая одежда second hand в Польше и Украине. Мода из вторых рук по отличным ценам."
+    }
+  },
+  "staticPages": {
+    "contact": {
+      "eyebrow": "Служба SecondVibe",
+      "title": "Свяжитесь с нами",
+      "intro": "Подскажем по заказам, возвратам и сотрудничеству.",
+      "sections": {
+        "support": {
+          "title": "Поддержка",
+          "subtitle": "Помощь клиентам",
+          "body": "Пишите о статусе заказа, наличии товаров и возвратах. Отвечаем в течение 24 часов."
+        },
+        "phone": {
+          "title": "Телефон",
+          "subtitle": "Линия SecondVibe",
+          "body": "Работаем с понедельника по пятницу, 9:00-17:00."
+        },
+        "address": {
+          "title": "Шоурум",
+          "subtitle": "Ждём в Варшаве",
+          "body": "ul. Przykładowa 10/2, 00-001 Warszawa"
+        }
+      }
+    }
+  }
+}

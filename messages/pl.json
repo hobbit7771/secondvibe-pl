@@ -1,0 +1,363 @@
+{
+  "common": {
+    "addToCart": "Dodaj do koszyka",
+    "buyNow": "Kup teraz",
+    "price": "Cena",
+    "size": "Rozmiar",
+    "condition": "Stan",
+    "brand": "Marka",
+    "description": "Opis",
+    "category": "Kategoria",
+    "search": "Szukaj",
+    "filter": "Filtruj",
+    "sort": "Sortuj",
+    "loading": "Ładowanie...",
+    "error": "Wystąpił błąd",
+    "save": "Zapisz",
+    "cancel": "Anuluj",
+    "delete": "Usuń",
+    "edit": "Edytuj",
+    "back": "Wstecz",
+    "next": "Dalej",
+    "submit": "Wyślij",
+    "total": "Razem"
+  },
+  "navigation": {
+    "home": "Strona główna",
+    "shop": "Sklep",
+    "aboutUs": "O nas",
+    "contact": "Kontakt",
+    "cart": "Koszyk",
+    "profile": "Profil",
+    "orders": "Zamówienia",
+    "favorites": "Ulubione",
+    "logout": "Wyloguj",
+    "login": "Zaloguj",
+    "admin": "Panel admina",
+    "categories": "Kategorie",
+    "language": "Język"
+  },
+  "languages": {
+    "pl": "Polski",
+    "uk": "Ukraiński",
+    "ru": "Rosyjski"
+  },
+  "homepage": {
+    "hero": {
+      "title": "SecondVibe.pl",
+      "subtitle": "Moda z drugiej ręki, pierwszej jakości",
+      "cta": "Zobacz kolekcję"
+    },
+    "featured": "Wyróżnione produkty",
+    "newArrivals": "Nowości",
+    "popularCategories": "Popularne kategorie"
+  },
+  "shop": {
+    "title": "Sklep",
+    "filters": {
+      "gender": "Płeć",
+      "category": "Kategoria",
+      "size": "Rozmiar",
+      "condition": "Stan",
+      "priceRange": "Zakres cen",
+      "brand": "Marka",
+      "color": "Kolor",
+      "clearAll": "Wyczyść filtry"
+    },
+    "sort": {
+      "label": "Sortuj według",
+      "newest": "Najnowsze",
+      "priceAsc": "Cena: od najniższej",
+      "priceDesc": "Cena: od najwyższej",
+      "popular": "Najpopularniejsze"
+    },
+    "noResults": "Nie znaleziono produktów",
+    "resultsCount": "{count} produktów"
+  },
+  "product": {
+    "details": "Szczegóły produktu",
+    "measurements": "Wymiary",
+    "materials": "Materiały",
+    "colors": "Kolory",
+    "shipping": "Dostawa",
+    "returns": "Zwroty",
+    "soldOut": "Wyprzedane",
+    "reserved": "Zarezerwowane",
+    "addedToCart": "Dodano do koszyka",
+    "viewCart": "Zobacz koszyk",
+    "continueShopping": "Kontynuuj zakupy",
+    "share": "Udostępnij",
+    "addToFavorites": "Dodaj do ulubionych",
+    "removeFromFavorites": "Usuń z ulubionych",
+    "similarProducts": "Podobne produkty",
+    "views": "{count} wyświetleń"
+  },
+  "cart": {
+    "title": "Koszyk",
+    "empty": "Twój koszyk jest pusty",
+    "continueShopping": "Wróć do zakupów",
+    "subtotal": "Suma częściowa",
+    "shipping": "Dostawa",
+    "total": "Do zapłaty",
+    "checkout": "Przejdź do kasy",
+    "remove": "Usuń",
+    "itemsCount": "{count} produktów",
+    "viewCart": "Przejdź do koszyka",
+    "quantity": "Liczba sztuk"
+  },
+  "layout": {
+    "categoryDrawer": {
+      "title": "Kategorie",
+      "description": "Wybierz linię i podkategorię, aby zawęzić katalog.",
+      "cta": "Kategorie"
+    }
+  },
+  "checkout": {
+    "title": "Kasa",
+    "steps": {
+      "shipping": "Adres dostawy",
+      "payment": "Płatność",
+      "confirmation": "Potwierdzenie"
+    },
+    "shippingAddress": {
+      "title": "Adres dostawy",
+      "name": "Imię i nazwisko",
+      "email": "Email",
+      "phone": "Telefon",
+      "street": "Ulica i numer",
+      "city": "Miasto",
+      "postalCode": "Kod pocztowy",
+      "country": "Kraj",
+      "inpostLocker": "Numer paczkomatu InPost"
+    },
+    "shippingMethod": {
+      "title": "Metoda dostawy",
+      "selectMethod": "Wybierz sposób dostawy"
+    },
+    "paymentMethod": {
+      "title": "Metoda płatności",
+      "cashOnDelivery": "Płatność przy odbiorze",
+      "onlinePayment": "Płatność online",
+      "onlinePaymentNote": "Płatności online będą dostępne wkrótce"
+    },
+    "orderSummary": "Podsumowanie zamówienia",
+    "placeOrder": "Złóż zamówienie",
+    "processingOrder": "Przetwarzanie zamówienia...",
+    "orderNotes": "Uwagi do zamówienia (opcjonalnie)"
+  },
+  "orderSuccess": {
+    "title": "Dziękujemy za zamówienie!",
+    "orderNumber": "Numer zamówienia",
+    "confirmationSent": "Potwierdzenie zostało wysłane na adres email",
+    "trackOrder": "Możesz śledzić swoje zamówienie w panelu użytkownika",
+    "goToOrders": "Moje zamówienia",
+    "continueShopping": "Wróć do zakupów"
+  },
+  "profile": {
+    "title": "Mój profil",
+    "personalInfo": "Dane osobowe",
+    "email": "Email",
+    "name": "Imię i nazwisko",
+    "phone": "Telefon",
+    "updateProfile": "Zaktualizuj profil",
+    "changePassword": "Zmień hasło",
+    "memberSince": "Z nami od",
+    "signInPrompt": "Zaloguj się, aby zarządzać swoim profilem.",
+    "helper": "Uzupełnij dane, aby szybciej finalizować zamówienia.",
+    "success": "Profil został zaktualizowany.",
+    "error": "Nie udało się zapisać zmian. Spróbuj ponownie.",
+    "pending": "Zapisywanie...",
+    "ordersShortcut": "Historia zakupów i statusy dostaw.",
+    "favoritesShortcut": "Zapisane produkty i powiadomienia o dostępności.",
+    "tabs": {
+      "overview": "Dane",
+      "orders": "Zamówienia",
+      "favorites": "Ulubione"
+    }
+  },
+  "orders": {
+    "title": "Moje zamówienia",
+    "empty": "Nie masz jeszcze żadnych zamówień",
+    "orderNumber": "Zamówienie",
+    "date": "Data",
+    "status": "Status",
+    "total": "Kwota",
+    "viewDetails": "Zobacz szczegóły",
+    "orderItems": "Produkty",
+    "shippingInfo": "Adres dostawy",
+    "contact": "Kontakt",
+    "paymentMethod": "Płatność",
+    "shippingMethod": "Dostawa",
+    "backToList": "Wróć do listy",
+    "signInPrompt": "Zaloguj się, aby zobaczyć historię zamówień.",
+    "historySubtitle": "Podsumowanie zakupów i aktualne statusy.",
+    "statuses": {
+      "pending": "Oczekujące",
+      "confirmed": "Potwierdzone",
+      "processing": "W realizacji",
+      "shipped": "Wysłane",
+      "delivered": "Dostarczone",
+      "cancelled": "Anulowane",
+      "refunded": "Zwrócone"
+    },
+    "trackingNumber": "Numer przesyłki"
+  },
+  "favorites": {
+    "title": "Ulubione",
+    "empty": "Nie masz jeszcze ulubionych produktów",
+    "removeConfirm": "Usunąć produkt z ulubionych?",
+    "signInPrompt": "Zaloguj się, aby zapisywać produkty.",
+    "helper": "Twoja lista zapisanych produktów.",
+    "remove": "Usuń",
+    "removing": "Usuwanie...",
+    "error": "Nie udało się usunąć produktu."
+  },
+  "conditions": {
+    "new_with_tags": "Nowy z metką",
+    "excellent": "Bardzo dobry",
+    "good": "Dobry",
+    "fair": "Zadowalający"
+  },
+  "admin": {
+    "dashboard": {
+      "title": "Panel admina",
+      "stats": {
+        "totalProducts": "Wszystkie produkty",
+        "availableProducts": "Dostępne",
+        "soldProducts": "Sprzedane",
+        "totalOrders": "Zamówienia",
+        "pendingOrders": "Oczekujące",
+        "revenue": "Przychód"
+      }
+    },
+    "products": {
+      "title": "Produkty",
+      "addNew": "Dodaj produkt",
+      "edit": "Edytuj produkt",
+      "deleteConfirm": "Czy na pewno chcesz usunąć ten produkt?",
+      "createDescription": "Uzupełnij pola, aby opublikować nowy produkt w katalogu.",
+      "createSuccess": "Produkt został zapisany.",
+      "createError": "Nie udało się zapisać produktu.",
+      "form": {
+        "basicInfo": "Podstawowe informacje",
+        "title": "Nazwa produktu",
+        "description": "Opis",
+        "price": "Cena (PLN)",
+        "originalPrice": "Cena oryginalna (opcjonalnie)",
+        "category": "Kategoria",
+        "subcategory": "Podkategoria",
+        "gender": "Płeć",
+        "brand": "Marka",
+        "size": "Rozmiar",
+        "condition": "Stan",
+        "status": "Status",
+        "images": "Zdjęcia",
+        "mainImage": "Zdjęcie główne",
+        "additionalImages": "Dodatkowe zdjęcia",
+        "uploadImages": "Przeciągnij zdjęcia lub kliknij aby wybrać",
+        "colors": "Kolory (oddziel przecinkami)",
+        "materials": "Materiały (oddziel przecinkami)",
+        "measurements": "Wymiary (opcjonalnie)",
+        "chest": "Klatka piersiowa (cm)",
+        "waist": "Talia (cm)",
+        "length": "Długość (cm)",
+        "generateSlug": "Generuj automatycznie",
+        "slug": "URL (slug)"
+      }
+    },
+    "orders": {
+      "title": "Zamówienia",
+      "viewDetails": "Szczegóły zamówienia",
+      "updateStatus": "Zmień status",
+      "addTracking": "Dodaj numer przesyłki",
+      "printOrder": "Drukuj zamówienie",
+      "customerInfo": "Dane klienta",
+      "shippingInfo": "Adres dostawy",
+      "orderItems": "Produkty",
+      "timeline": "Historia zmian"
+    },
+    "users": {
+      "title": "Użytkownicy",
+      "role": "Rola",
+      "changeRole": "Zmień rolę",
+      "roles": {
+        "user": "Użytkownik",
+        "moderator": "Moderator",
+        "admin": "Administrator"
+      }
+    }
+  },
+  "auth": {
+    "login": "Zaloguj się",
+    "register": "Zarejestruj się",
+    "email": "Email",
+    "password": "Hasło",
+    "confirmPassword": "Potwierdź hasło",
+    "forgotPassword": "Zapomniałeś hasła?",
+    "noAccount": "Nie masz konta?",
+    "hasAccount": "Masz już konto?",
+    "continueWithGoogle": "Kontynuuj z Google",
+    "or": "lub",
+    "resetPassword": "Resetuj hasło",
+    "backToLogin": "Wróć do logowania"
+  },
+  "footer": {
+    "aboutUs": "O nas",
+    "contact": "Kontakt",
+    "shipping": "Dostawa i zwroty",
+    "privacy": "Polityka prywatności",
+    "terms": "Regulamin",
+    "faq": "FAQ",
+    "followUs": "Śledź nas",
+    "newsletter": "Newsletter",
+    "subscribeNewsletter": "Zapisz się do newslettera",
+    "enterEmail": "Wpisz swój email",
+    "subscribe": "Zapisz się",
+    "copyright": "© 2024 SecondVibe.pl. Wszelkie prawa zastrzeżone."
+  },
+  "seo": {
+    "home": {
+      "title": "SecondVibe.pl - Odzież Second Hand | Polska i Ukraina",
+      "description": "Najlepsza odzież second hand w Polsce i Ukrainie. Moda z drugiej ręki w świetnych cenach. Kurtki, spodnie, buty i więcej!"
+    },
+    "shop": {
+      "title": "Sklep - Odzież Second Hand | SecondVibe.pl",
+      "description": "Przeglądaj naszą kolekcję odzieży second hand. Markowe ubrania w niskich cenach."
+    }
+  },
+  "errors": {
+    "generic": "Coś poszło nie tak. Spróbuj ponownie.",
+    "notFound": "Nie znaleziono strony",
+    "unauthorized": "Nie masz uprawnień do tej strony",
+    "serverError": "Błąd serwera. Spróbuj ponownie później.",
+    "requiredField": "To pole jest wymagane",
+    "invalidEmail": "Nieprawidłowy adres email",
+    "invalidPhone": "Nieprawidłowy numer telefonu",
+    "minLength": "Minimum {min} znaków",
+    "maxLength": "Maksimum {max} znaków"
+  },
+  "staticPages": {
+    "contact": {
+      "eyebrow": "Wsparcie SecondVibe",
+      "title": "Skontaktuj się z nami",
+      "intro": "Jesteśmy tu, aby pomóc z zamówieniami, zwrotami i współpracą.",
+      "sections": {
+        "support": {
+          "title": "Wsparcie",
+          "subtitle": "Pomoc dla klientów",
+          "body": "Pisz do nas w sprawie statusu zamówienia, dostępności produktów i zwrotów. Odpowiadamy w ciągu 24h."
+        },
+        "phone": {
+          "title": "Telefon",
+          "subtitle": "Infolinia SecondVibe",
+          "body": "Dostępna od poniedziałku do piątku w godzinach 9:00-17:00."
+        },
+        "address": {
+          "title": "Showroom",
+          "subtitle": "Odwiedź nas w Warszawie",
+          "body": "ul. Przykładowa 10/2, 00-001 Warszawa"
+        }
+      }
+    }
+  }
+}
